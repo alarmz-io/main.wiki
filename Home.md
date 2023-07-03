@@ -10,8 +10,8 @@ Alarmz Protocol solutions redefine the industry that prioritize enhanced confide
 
 https://alarmz.io
 
-Telegram:  https://t.me/alarmzio
-Telegram:  https://t.me/alarmzprotocol		 
-Instagram: https://www.instagram.com/alarmzprotocol	
-Twitter:   https://twitter.com/Alarmzprotocol
+Telegram:  https://t.me/alarmzio \n
+Telegram:  https://t.me/alarmzprotocol	\n	 
+Instagram: https://www.instagram.com/alarmzprotocol \n	
+Twitter:   https://twitter.com/Alarmzprotocol \n
 Discord:   https://discord.gg/T4GT8kMe	Discord
