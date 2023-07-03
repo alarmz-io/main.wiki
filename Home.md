@@ -14,4 +14,4 @@ Telegram:  https://t.me/alarmzio <br />
 Telegram:  https://t.me/alarmzprotocol	<br />	 
 Instagram: https://www.instagram.com/alarmzprotocol <br />
 Twitter:   https://twitter.com/Alarmzprotocol <br />
-Discord:   https://discord.gg/T4GT8kMe	Discord
+Discord:   https://discord.gg/T4GT8kMe 
