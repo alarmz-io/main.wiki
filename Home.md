@@ -1,4 +1,4 @@
-# Welcome to github Repository of Alarmz.io 
+# Welcome to github repository of Alarmz.io 
 
 
 ### Alarmz.io is a Web 3 Unified Communication Protocol
